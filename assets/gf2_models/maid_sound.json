@@ -1,0 +1,8 @@
+{
+	"pack_name": "{sound_pack.gf2_models.name}",
+	"version": "1.0.0",
+	"icon": "gf2_models:textures/sound_icon.png",
+	"description": "{sound_pack.gf2_models.desc}",
+	"date": "2025-02-04",
+	"author": ["ELMO_SYG"]
+}

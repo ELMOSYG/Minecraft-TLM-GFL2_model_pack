@@ -1,0 +1,331 @@
+{
+	"pack_name": "{maid_pack.gf2_models.name}",
+	"model_list": [
+		{
+			"model_id": "gf2_models:ro635",
+			"is_gecko": true,
+			"animation": [
+				"gf2_models:animation/ro635.main.animation.json",
+				"gf2_models:animation/ro635.condition.animation.json",
+				"gf2_models:animation/ro635.tac.animation.json"
+			],
+			"render_entity_scale": 0.7,
+			"description": ["{model.gf2_models.ro635.desc}"]
+		},
+		{
+			"model_id": "gf2_models:gf2_soap",
+			"is_gecko": true,
+			"render_entity_scale": 0.7,
+			"animation": [
+				"gf2_models:animation/gf2_soap.main.animation.json",
+				"gf2_models:animation/gf2_soap.condition.animation.json",
+				"gf2_models:animation/gf2_soap.tac.animation.json"
+			],
+			"description": ["{model.gf2_models.gf2_soap.desc}"]
+		},
+		{
+			"model_id": "gf2_models:ct",
+			"is_gecko": true,
+			"use_sound_pack_id": "sp_sounds",
+			"animation": [
+				"gf2_models:animation/ct.main.animation.json",
+				"gf2_models:animation/ct.condition.animation.json",
+				"gf2_models:animation/ct.tac.animation.json"
+			],
+			"render_entity_scale": 0.7,
+			"description": ["{model.gf2_models.ct.desc}"]
+		},
+		{
+			"model_id": "gf2_models:makiatto",
+			"is_gecko": true,
+			"render_entity_scale": 0.7,
+			"use_sound_pack_id": "gf2_models",
+			"animation": [
+				"gf2_models:animation/makiatto.main.animation.json",
+				"gf2_models:animation/makiatto.condition.animation.json",
+				"gf2_models:animation/makiatto.tac.animation.json"
+			],
+			"description": ["{model.gf2_models.makiatto.desc}"]
+		},
+		{
+			"model_id": "gf2_models:lind",
+			"is_gecko": true,
+			"render_entity_scale": 0.7,
+			"animation": [
+				"gf2_models:animation/lind.main.animation.json",
+				"gf2_models:animation/lind.condition.animation.json",
+				"gf2_models:animation/lind.tac.animation.json"
+			],
+			"description": ["{model.gf2_models.lind.desc}"]
+		},
+		{
+			"model_id": "gf2_models:cheeta",
+			"is_gecko": true,
+			"use_sound_pack_id": "mp7_sounds",
+			"animation": [
+				"gf2_models:animation/cheeta.main.animation.json",
+				"gf2_models:animation/cheeta.condition.animation.json",
+				"gf2_models:animation/cheeta.tac.animation.json"
+			],
+			"render_entity_scale": 0.7,
+			"description": ["{model.gf2_models.cheeta.desc}"]
+		},
+		{
+			"model_id": "gf2_models:tololo",
+			"is_gecko": true,
+			"use_sound_pack_id": "tll_sounds",
+			"animation": [
+				"gf2_models:animation/tololo.main.animation.json",
+				"gf2_models:animation/tololo.condition.animation.json",
+				"gf2_models:animation/tololo.tac.animation.json"
+			],
+			"render_entity_scale": 0.7,
+			"description": ["{model.gf2_models.tololo.desc}"]
+		},
+		{
+			"model_id": "gf2_models:jktololo",
+			"is_gecko": true,
+			"render_entity_scale": 0.7,
+			"use_sound_pack_id": "tll_sounds",
+			"animation": [
+				"gf2_models:animation/jktololo.main.animation.json",
+				"gf2_models:animation/jktololo.condition.animation.json",
+				"gf2_models:animation/jktololo.tac.animation.json"
+			],
+			"description": ["{model.gf2_models.jktololo.desc}"]
+		},
+		{
+			"model_id": "gf2_models:qiongjiu",
+			"is_gecko": true,
+			"use_sound_pack_id": "qiongjiu_sound",
+			"animation": [
+				"gf2_models:animation/qiongjiu.main.animation.json",
+				"gf2_models:animation/qiongjiu.condition.animation.json",
+				"gf2_models:animation/qiongjiu.tac.animation.json"
+			],
+			"render_entity_scale": 0.7,
+			"description": ["{model.gf2_models.qiongjiu.desc}"]
+		},
+		{
+			"model_id": "gf2_models:leva",
+			"is_gecko": true,
+			"animation": [
+				"gf2_models:animation/leva.main.animation.json",
+				"gf2_models:animation/leva.condition.animation.json",
+				"gf2_models:animation/leva.tac.animation.json"
+			],
+			"render_entity_scale": 0.7,
+			"description": ["{model.gf2_models.leva.desc}"]
+		},
+		{
+			"model_id": "gf2_models:lenna",
+			"is_gecko": true,
+			"use_sound_pack_id": "9_sounds",
+			"animation": [
+				"gf2_models:animation/lenna.main.animation.json",
+				"gf2_models:animation/lenna.condition.animation.json",
+				"gf2_models:animation/lenna.tac.animation.json"
+			],
+			"render_entity_scale": 0.7,
+			"description": ["{model.gf2_models.lenna.desc}"]
+		},
+		{
+			"model_id": "gf2_models:ump40",
+			"is_gecko": true,
+			"animation": [
+				"gf2_models:animation/ump40.main.animation.json",
+				"gf2_models:animation/ump40.condition.animation.json",
+				"gf2_models:animation/ump40.tac.animation.json"
+			],
+			"render_entity_scale": 0.7,
+			"description": ["{model.gf2_models.ump40.desc}"]
+		},
+		{
+			"model_id": "gf2_models:klukai",
+			"is_gecko": true,
+			"animation": [
+				"gf2_models:animation/klukai.main.animation.json",
+				"gf2_models:animation/klukai.condition.animation.json",
+				"gf2_models:animation/klukai.tac.animation.json"
+			],
+			"render_entity_scale": 0.7,
+			"description": ["{model.gf2_models.klukai.desc}"]
+		},
+		{
+			"model_id": "gf2_models:g11",
+			"is_gecko": true,
+			"render_entity_scale": 0.7,
+			"animation": [
+				"gf2_models:animation/g11.main.animation.json",
+				"gf2_models:animation/g11.condition.animation.json",
+				"gf2_models:animation/g11.tac.animation.json"
+			],
+			"description": ["{model.gf2_models.g11.desc}"]
+		},
+		{
+			"model_id": "gf2_models:g28",
+			"is_gecko": true,
+			"render_entity_scale": 0.7,
+			"animation": [
+				"gf2_models:animation/g28.main.animation.json",
+				"gf2_models:animation/g28.condition.animation.json",
+				"gf2_models:animation/g28.tac.animation.json"
+			],
+			"description": ["{model.gf2_models.g28.desc}"]
+		},
+		{
+			"model_id": "gf2_models:ads",
+			"is_gecko": true,
+			"animation": [
+				"gf2_models:animation/ads.main.animation.json",
+				"gf2_models:animation/ads.condition.animation.json",
+				"gf2_models:animation/ads.tac.animation.json"
+			],
+			"render_entity_scale": 0.7,
+			"description": ["{model.gf2_models.ads.desc}"]
+		},
+		{
+			"model_id": "gf2_models:vivi",
+			"is_gecko": true,
+			"use_sound_pack_id": "vv_sounds",
+			"animation": [
+				"gf2_models:animation/vivi.main.animation.json",
+				"gf2_models:animation/vivi.condition.animation.json",
+				"gf2_models:animation/vivi.tac.animation.json"
+			],
+			"render_entity_scale": 0.7,
+			"description": ["{model.gf2_models.vivi.desc}"]
+		},
+		{
+			"model_id": "gf2_models:suomi",
+			"is_gecko": true,
+			"use_sound_pack_id": "suomi_sounds",
+			"animation": [
+				"gf2_models:animation/suomi.main.animation.json",
+				"gf2_models:animation/suomi.condition.animation.json",
+				"gf2_models:animation/suomi.tac.animation.json"
+			],
+			"render_entity_scale": 0.7,
+			"description": ["{model.gf2_models.suomi.desc}"]
+		},
+		{
+			"model_id": "gf2_models:ksvk",
+			"is_gecko": true,
+			"use_sound_pack_id": "ksvk_sound",
+			"animation": [
+				"gf2_models:animation/ksvk.main.animation.json",
+				"gf2_models:animation/ksvk.condition.animation.json",
+				"gf2_models:animation/ksvk.tac.animation.json"
+			],
+			"render_entity_scale": 0.7,
+			"description": ["{model.gf2_models.ksvk.desc}"]
+		},
+		{
+			"model_id": "gf2_models:lotta",
+			"is_gecko": true,
+			"use_sound_pack_id": "lotta_sounds",
+			"animation": [
+				"gf2_models:animation/lotta.main.animation.json",
+				"gf2_models:animation/lotta.condition.animation.json",
+				"gf2_models:animation/lotta.tac.animation.json"
+			],
+			"render_entity_scale": 0.7,
+			"description": ["{model.gf2_models.lotta.desc}"]
+		},
+		{
+			"model_id": "gf2_models:qiuhua",
+			"is_gecko": true,
+			"render_entity_scale": 0.7,
+			"animation": [
+				"gf2_models:animation/qiuhua.main.animation.json",
+				"gf2_models:animation/qiuhua.condition.animation.json",
+				"gf2_models:animation/qiuhua.tac.animation.json"
+			],
+			"description": ["{model.gf2_models.qiuhua.desc}"]
+		},
+		{
+			"model_id": "gf2_models:bsd",
+			"is_gecko": true,
+			"animation": [
+				"gf2_models:animation/bsd.main.animation.json",
+				"gf2_models:animation/bsd.condition.animation.json",
+				"gf2_models:animation/bsd.tac.animation.json"
+			],
+			"render_entity_scale": 0.7,
+			"description": ["{model.gf2_models.bsd.desc}"]
+		},
+		{
+			"model_id": "gf2_models:m200",
+			"is_gecko": true,
+			"render_entity_scale": 0.7,
+			"animation": [
+				"gf2_models:animation/m200.main.animation.json",
+				"gf2_models:animation/m200.condition.animation.json",
+				"gf2_models:animation/m200.tac.animation.json"
+			],
+			"description": ["{model.gf2_models.m200.desc}"]
+		},
+		{
+			"model_id": "gf2_models:lewis",
+			"is_gecko": true,
+			"animation": [
+				"gf2_models:animation/lewis.main.animation.json",
+				"gf2_models:animation/lewis.condition.animation.json",
+				"gf2_models:animation/lewis.tac.animation.json"
+			],
+			"render_entity_scale": 0.7,
+			"description": ["{model.gf2_models.lewis.desc}"]
+		},
+		{
+			"model_id": "gf2_models:vp12",
+			"is_gecko": true,
+			"render_entity_scale": 0.7,
+			"animation": [
+				"gf2_models:animation/vp12.main.animation.json",
+				"gf2_models:animation/vp12.condition.animation.json",
+				"gf2_models:animation/vp12.tac.animation.json"
+			],
+			"description": ["{model.gf2_models.vp12.desc}"]
+		},
+		{
+			"model_id": "gf2_models:gf2_colphne",
+			"is_gecko": true,
+			"render_entity_scale": 0.7,
+			"use_sound_pack_id": "colphne_sounds",
+			"description": ["{model.gf2_models.gf2_colphne.desc}"],
+			"animation": [
+				"gf2_models:animation/gf2_colphne.main.animation.json",
+				"gf2_models:animation/gf2_colphne.condition.animation.json",
+				"gf2_models:animation/gf2_colphne.tac.animation.json"
+			]
+		},
+		{
+			"model_id": "gf2_models:groza",
+			"is_gecko": true,
+			"render_entity_scale": 0.7,
+			"use_sound_pack_id": "ots14_sounds",
+			"animation": [
+				"gf2_models:animation/groza.main.animation.json",
+				"gf2_models:animation/groza.condition.animation.json",
+				"gf2_models:animation/groza.tac.animation.json"
+			],
+			"description": ["{model.gf2_models.groza.desc}"]
+		},
+		{
+			"model_id": "gf2_models:mayling",
+			"is_gecko": true,
+			"render_entity_scale": 0.7,
+			"description": ["{model.gf2_models.mayling.desc}"],
+			"animation": [
+				"gf2_models:animation/mayling.main.animation.json",
+				"gf2_models:animation/mayling.condition.animation.json",
+				"gf2_models:animation/mayling.tac.animation.json"
+			]
+		}
+	],
+	"version": "3.0.0",
+	"author": ["ELMO_SYG"],
+	"date": "2026-05-06",
+	"icon": "gf2_models:textures/maid_icon.png",
+	"description": ["{maid_pack.gf2_models.desc}"]
+}
